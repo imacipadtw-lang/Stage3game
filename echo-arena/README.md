@@ -6,3 +6,7 @@
 - `voices.json`：97 段預先產生的英語語音（Kokoro 神經語音，MP3 / base64）
 
 直接用瀏覽器開啟 `index.html`，或部署到 GitHub Pages 即可遊玩。
+
+## 單字、句型、課文清單
+
+同資料夾的 `list.js`。加單字或改內容只改清單檔，不用改網頁。全部的對照表：https://github.com/imacipadtw-lang/teachers/blob/index.html/workbook/lists/README.md

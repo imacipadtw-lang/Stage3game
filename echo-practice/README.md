@@ -8,3 +8,7 @@
 - `lame.min.js`：瀏覽器端 MP3 編碼器（lamejs 1.2.1，LGPL-3.0，見 LICENSE-lamejs.txt），用來把跟讀錄音合成一個 MP3 匯出給家長、老師
 
 需用 https 開啟並允許麥克風；語音評分支援 Safari（iOS 14.5+）與 Chrome。
+
+## 單字、句型、課文清單
+
+同資料夾的 `list.js`。加單字或改內容只改清單檔，不用改網頁。全部的對照表：https://github.com/imacipadtw-lang/teachers/blob/index.html/workbook/lists/README.md
